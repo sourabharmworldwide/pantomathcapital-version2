@@ -1,0 +1,1275 @@
+@media only screen and (max-width:1200px) {
+    .cust-container {
+        padding: 0 16px;
+    }
+
+    .hero-content,
+    .hero-tabs-nav {
+        padding: 0 16px;
+    }
+
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-content h1 br {
+        display: none;
+    }
+
+    .service-slider-sec .ibf-head {
+        padding: 0 40px 0 16px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .leftimgcont,
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr {
+        width: 100%;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .explore-our-sec .side-space {
+        margin: 0 40px 0 16px;
+    }
+
+    .meet-founder-sec .meetfounder-inner .meetfounder-right {
+        padding-right: 16px;
+    }
+
+    .workplace-card:not(:hover) .workplace-card-overlay .workplace-card-overlay-inner,
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        transform: translateY(0);
+    }
+
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        background: var(--head-hover-bgclr);
+        padding: 20px 12px;
+        height: 115px;
+    }
+
+    .workplace-card-overlay h3 {
+        color: #fff;
+    }
+}
+
+@media only screen and (max-width:1024px) {
+    .finance-sec-inner {
+        align-items: center;
+    }
+
+    .tandc-content-sec .mytermshead {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+}
+
+@media only screen and (max-width:992px) {
+    .impact-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .service-slider-sec .ibf-head {
+        padding: 40px 16px;
+    }
+
+    .ibf-grid .ibf-left {
+        background: none;
+    }
+
+    .service-slider-sec.our-resource-sec-home .ibf-grid {
+        background: none;
+    }
+
+    .service-slider-sec.our-resource-sec-home {
+        background-size: cover;
+        padding-top: 40px;
+        margin-top: 50px;
+    }
+
+    .service-slider-sec .ibf-grid {
+        grid-template-columns: 100%;
+        background: url(/src/assets/images/home/rayss.png) no-repeat;
+        background-position: top left;
+        background-size: cover;
+    }
+
+    .service-slider-sec .ibf-right {
+        padding: 20px 0 20px 16px;
+    }
+
+    .service-slider-sec .custom-pagination.desktop-visible {
+        display: none;
+    }
+
+    .service-slider-sec .custom-pagination.mobile-visible {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin: 20px 0 50px 0;
+    }
+
+    .common-sec-title {
+        font-size: 38px;
+        line-height: 46px;
+    }
+
+    .io-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        gap: 40px;
+    }
+
+    .io-container .io-image {
+        padding-right: 16px;
+    }
+
+    .io-content {
+        padding: 0 16px;
+    }
+
+    .slide-content-wrapper {
+        flex-wrap: wrap;
+    }
+
+    .slide-content-wrapper .left-col,
+    .slide-content-wrapper .right-col {
+        width: 100%;
+    }
+
+    .banniner-title {
+        padding: 40px 0;
+    }
+
+    .banniner-title>h1 {
+        font-size: 40px;
+        line-height: 45px;
+    }
+
+    .slide-content-wrapper {
+        gap: 30px;
+        padding: 30px 0;
+    }
+
+    .contact-container .form-section {
+        padding: 24px 16px;
+    }
+
+    .form-section>p {
+        font-size: 14px;
+        margin: 0 0 5px 0;
+    }
+
+    .map-wrapper {
+        height: 340px;
+    }
+
+    .leader-card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .leadership-modalbox {
+        width: 95%;
+    }
+
+    .leader-card-grid .leader-desc .leadnameandlinkedin>h3 {
+        font-size: 14px;
+    }
+
+    .leader-modal-header .leader-modal-title h2 {
+        font-size: 28px;
+    }
+
+    .leader-modal-header span {
+        font-size: 16px;
+    }
+
+    .values-grid {
+        display: flex;
+        gap: 12px;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .values-grid .value-card {
+        height: 240px;
+        min-width: 35%;
+        padding: 20px;
+    }
+
+    .value-icon img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .workplace-grid {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 35px;
+    }
+
+    .workplace-card {
+        background-size: cover;
+    }
+
+    .myaboutthreecolinnercardcontainer {
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .how-it-works-sec .how-it-works-inner {
+        margin-top: 48px;
+        gap: 25px;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media only screen and (max-width:768px) {
+    .insights-wrapper .image-wrap {
+        height: 160px;
+    }
+
+    .topgap100 {
+        margin-top: 60px;
+    }
+
+    .financial-cards {
+        gap: 20px;
+    }
+
+    .financial-card {
+        height: 300px;
+    }
+
+    .financial-card:hover {
+        height: 340px;
+    }
+
+    .financial-card .card-overlay {
+        padding: 15px;
+    }
+
+    .financial-title {
+        font-size: 28px;
+    }
+
+    .financial-subtitle {
+        font-size: 15px;
+    }
+
+    .homepagepowering-modal.show .modal .modal-content {
+        flex-wrap: wrap;
+        gap: 25px;
+        justify-content: start;
+    }
+
+    .homepagepowering-modal.show .modal {
+        width: 90vw;
+        padding: 20px 16px;
+    }
+
+    .homepagepowering-modal-right .modal-link {
+        margin-bottom: 10px;
+    }
+
+    .homepagepowering-modal-left {
+        width: 50%;
+    }
+
+    .homepagepowering-modal-right {
+        width: 100%;
+    }
+
+    .footer-container {
+        gap: 0;
+    }
+
+    .footer-column h4 {
+        margin: 0;
+        padding: 16px;
+        font-size: 16px;
+    }
+
+
+    .footer-column.widthFootCol {
+        border-bottom: 1px solid var(--head-hover-bgclr);
+    }
+
+    .footer-column.widthFootCol.thefstchldfoot {
+        border-top: 1px solid var(--head-hover-bgclr);
+    }
+
+    .footer-column h4 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    .footer-column ul {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        padding: 0 20px;
+    }
+
+    .footer-column ul.open {
+        max-height: 500px;
+    }
+
+    .footer-column ul li {
+        border-bottom: 1px solid #4B59631A;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+    }
+
+    .footer-column ul li:last-child {
+        border-bottom: none;
+    }
+
+    .footer-column h4 .arrow,
+    .footer-col-mobile-logo {
+        display: block;
+    }
+
+    .foot-desktop-logo {
+        display: none;
+    }
+
+    .footer-column .arrow {
+        font-size: 20px;
+    }
+
+    .footer-column.footer-column-logo {
+        margin-top: 40px;
+    }
+
+    .social-icons {
+        margin: 40px 0;
+    }
+
+    .footer-copy {
+        margin: 0;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+        padding: 18px;
+    }
+
+    .our-platform-sec-inv-bank .capital-cards-container {
+        flex-wrap: wrap;
+    }
+
+    .our-platform-sec-inv-bank .capital-cards-container .capital-card {
+        min-width: 100%;
+    }
+
+    .finance-sec-inner {
+        padding-top: 60px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .finance-sec-inner .finance-sec-img {
+        text-align: center;
+    }
+
+    .finance-sec-inner .finance-content {
+        margin-top: 40px;
+    }
+
+    .explore-our-sec .explore-our-sec-inner {
+        flex-wrap: wrap;
+    }
+
+    .finance-sec-inner .finance-sec-img,
+    .finance-sec-inner .finance-content,
+    .explore-our-sec .side-space,
+    .explore-our-sec .explore-img {
+        width: 100%;
+    }
+
+    .explore-our-sec .explore-img {
+        border-top-right-radius: 16px;
+        border-bottom-right-radius: 16px;
+        margin-right: 16px;
+        margin-top: 20px;
+    }
+
+    .multileadfounder-sec .csr-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .multileadfounder-sec .csr-images {
+        height: 400px;
+        margin: 0;
+        padding: 0 20px;
+    }
+
+    .about-tab-wrapper .tab1-layout .tab1-desc {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .meet-founder-sec .meetfounder-inner {
+        flex-wrap: wrap;
+        background: url(../images/about/rightbgofhomeinvst.webp) no-repeat;
+        padding: 0;
+        background-size: cover;
+        background-position: top -100px center;
+    }
+
+    .meetfounder-left,
+    .meet-founder-sec .meetfounder-inner .meetfounder-right {
+        width: 100%;
+    }
+
+    .meet-founder-sec .meetfounder-inner .meetfounder-right {
+        padding-right: 0;
+    }
+
+    .meetfounder-left {
+        padding: 40px 16px;
+    }
+
+    .meet-founder-sec .meetfounder-right .leader-card-grid {
+        padding: 0 16px;
+    }
+
+    .testimonials-grid {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .testimonials-grid .testimonial-card {
+        min-width: 40%;
+    }
+
+    .workplace-card {
+        min-height: 300px;
+        box-shadow: none;
+    }
+
+    .investorfinanceinner.finance-sec-inner .finance-content {
+        padding: 0 16px;
+    }
+}
+
+@media only screen and (max-width:767px) {
+    .leader-card-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+
+    .leadership-modalbox {
+        width: 95%;
+        height: 95vh;
+        overflow: hidden;
+        overflow-y: scroll;
+        padding: 12px;
+    }
+
+    .leader-modal-container {
+        flex-wrap: wrap;
+    }
+
+    .leader-modal-container .leader-modal-image {
+        max-width: 100%;
+    }
+
+    .leader-card-grid .leaderscard .leader-image {
+        border-radius: 12px;
+        width: 100%;
+        height: auto;
+    }
+
+    .leader-card-grid .leader-desc {
+        border-radius: 10px;
+        padding: 10px;
+        bottom: 20px;
+        right: 10px;
+        width: calc(100% - 20px);
+    }
+
+    .leader-modal-header .leader-modal-title h2 {
+        font-size: 24px;
+    }
+}
+
+@media only screen and (max-width:676px) {
+    .eyebrow {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+        line-height: 46px;
+        margin: 16px 0 30px 0;
+    }
+
+    .hero-link {
+        font-size: 14px;
+    }
+
+    .comon-cta .arowbtnicn>img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .card-inner .logo {
+        height: 45px;
+    }
+
+    .hero-tabs-nav {
+        padding: 0 16px;
+        gap: 18px;
+        display: flex;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .hero-tabs-nav .tab-btn {
+        font-size: 12px;
+        padding: 16px 0;
+        min-width: fit-content;
+    }
+
+    .impact-card {
+        background: #F4EDF1;
+        padding: 10px 15px;
+    }
+
+    .impact-container {
+        gap: 16px;
+    }
+
+    .impact-icon {
+        width: 22px;
+        top: -5px;
+    }
+
+    .impact-value {
+        font-size: 30px;
+        line-height: 38px;
+        margin-left: 15px;
+    }
+
+    .impact-label {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .common-sec-title,
+    .commcon-head h3 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .ibf-card-image {
+        height: 170px;
+    }
+
+    .ibf-card-desc {
+        padding: 16px;
+    }
+
+    .ibf-card-image .ibfcard-icn {
+        width: 60px;
+        bottom: -25px;
+        height: 60px;
+    }
+
+    .ibf-swiper .card-title {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .service-slider-sec .ibf-right {
+        /* background-size: cover;
+        background-position: right -105px top; */
+        background-size: cover;
+        background-position: right top;
+        border-top-left-radius: 16px;
+        border-bottom-left-radius: 16px;
+        margin-left: 10px;
+        overflow: hidden;
+    }
+
+    .investment-card {
+        padding: 16px;
+    }
+
+    .investment-section .investment-section-inner {
+        gap: 20px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+    }
+
+    .investment-card h3 {
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 0;
+    }
+
+    .homepagepowering-modal .common-sec-title {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .homepagepowering-modal-right ul li {
+        font-size: 14px;
+    }
+
+    .ibf-head>p.pinktitle {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .financial-cards {
+        gap: 20px;
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .financial-card {
+        height: 300px;
+        min-width: 75%;
+    }
+
+    .card-overlay h3 {
+        font-size: 16px;
+    }
+
+    .io-tag {
+        font-size: 16px;
+    }
+
+    .insights-wrapper .insight-card .title {
+        font-size: 16px;
+    }
+
+    .insights-wrapper .insight-card .description {
+        font-size: 12px;
+    }
+
+    .insights-wrapper .swiper-fraction span {
+        font-size: 14px;
+    }
+
+    .contact-desc-items p {
+        font-size: 15px;
+    }
+
+    .contact-item .icon-wrapper span {
+        width: 48px;
+        height: 48px;
+    }
+
+    .contact-item .icon-wrapper span img {
+        width: 20px;
+    }
+
+    .contact-container .left-section {
+        padding: 30px 15px;
+    }
+
+    .map-wrapper {
+        height: 200px;
+    }
+
+    .comon-desc,
+    .multileadfounder-sec .csr-card ul li {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card img {
+        width: 35px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card .highlight-title {
+        font-size: 15px;
+    }
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr .highlight-card .highlight-desc {
+        font-size: 12px;
+    }
+
+    .our-platform-sec-inv-bank .capital-card .capital-card-img {
+        width: 134px;
+    }
+
+    .our-platform-sec-inv-bank .capital-card-desc p {
+        margin-bottom: 50px;
+    }
+
+
+
+    .insights-wrapper .insight-card.investbank-insgihtcard {
+        padding: 8px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap {
+        height: 160px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .title {
+        margin: 6px 0 8px 0;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .learn-more {
+        font-size: 12px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .learn-more>img {
+        width: 10px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap span {
+        top: 10px;
+        left: 5px;
+        font-size: 10px;
+    }
+
+    .finance-section {
+        background-size: 400%;
+    }
+
+    .explore-our-sec .acc-title {
+        font-size: 18px;
+    }
+
+    .explore-accordion .acc-content {
+        font-size: 14px;
+    }
+
+    .explore-accordion .acc-item::after {
+        width: 100%;
+    }
+
+    .explore-our-sec .explore-img img {
+        height: 340px;
+        object-fit: cover;
+    }
+
+    .multileadfounder-sec .csr-card {
+        padding: 24px 14px;
+    }
+
+    .multileadfounder-sec .csr-images {
+        height: 270px;
+        margin: -10px 0 0 0;
+        padding: 0 20px;
+    }
+
+    .pantonews-grid .pantonews-card {
+        max-width: 100%;
+        max-height: 370px;
+    }
+
+    .pantonews-card-content h3,
+    .press-card .press-release-card-title {
+        font-size: 18px;
+        margin: 10px 0;
+        line-height: 22px;
+    }
+
+    .news-date-down,
+    .pantonews-card-content p {
+        font-size: 14px;
+    }
+
+    .news-hover-downldimg {
+        width: 14px;
+    }
+
+    .myaboutthreecolinnercardcontainer .newAboutbox {
+        min-width: 80%;
+    }
+
+    .myaboutthreecolinnercardcontainer .newAboutbox .three-col-item {
+        padding: 20px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper {
+        margin-left: 15px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper:last-child {
+        margin-bottom: 25px;
+    }
+
+    .service-slider-sec.our-resource-sec-home .ibf-right {
+        margin-left: 0;
+    }
+
+    .our-resource-sec-home .aboutus-vis-mison-sec .vision-wrapper .vision-shadow {
+        bottom: -15px;
+        right: 15px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-shadow {
+        bottom: -18px;
+        right: 15px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card {
+        padding: 40px 20px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content h3 {
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content p {
+        font-size: 16px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card.expvisioncard .vision-icon {
+        width: 100%;
+        margin: 0 0 10px 0;
+        padding: 0 0 10px 0;
+        border-right: none;
+        border-bottom: 4px solid var(--head-hover-bgclr);
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon img {
+        width: 40%;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card.expvisioncard .pantalogovisioncontent {
+        width: 100%;
+        border-radius: 5px;
+    }
+
+    .about-tab-wrapper .about-tabs-header {
+        gap: 10px;
+        overflow: hidden;
+        overflow-x: scroll;
+        justify-content: start;
+    }
+
+    .about-tab-wrapper .about-tab-item {
+        min-width: fit-content;
+        padding: 10px 20px;
+        border-radius: 10px;
+    }
+
+    .testimonials-header {
+        flex-wrap: wrap;
+    }
+
+    .testimonials-header>a {
+        display: none;
+    }
+
+    .mobilevisible {
+        display: inline-flex !important;
+        margin-top: 30px;
+    }
+
+    .testimonials-grid .testimonial-card {
+        min-width: 75%;
+    }
+
+    .testimonials-sec .thumb-wrapper {
+        height: 206px;
+    }
+
+    .testimonial-info h4 {
+        font-size: 18px;
+    }
+
+    .panto-group-ecosystem .logo-slide {
+        width: 42% !important;
+        height: auto;
+    }
+
+    .panto-group-ecosystem .swiper-wrapper {
+        margin-left: 10px;
+    }
+
+    .meet-founder-sec .meetfounder-right .leader-card-grid {
+        gap: 6px;
+    }
+
+    .leader-card-grid .leader-desc {
+        padding: 5px;
+    }
+
+    .leader-card-grid .leader-desc>p {
+        font-size: 14px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon {
+        text-align: right;
+    }
+
+    .meet-founder-sec .meetfounder-right .leader-card-grid .leader-desc h3>img {
+        width: 8px;
+        margin-left: 6px;
+    }
+
+    .leader-desc .leadnameandlinkedin a>img {
+        width: 15px;
+    }
+
+    .tandc-content-sec .comon-desc,
+    .tandc-content-sec .mydivcontterms ul li {
+        font-size: 14px;
+    }
+
+    .tandc-content-sec .mytermshead {
+        font-size: 20px;
+        line-height: 30px;
+        margin-bottom: 8px;
+    }
+
+    .workplace-grid {
+        gap: 10px;
+    }
+
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        padding: 12px;
+        height: 110px;
+    }
+
+    .workplace-card-overlay h3 {
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 8px;
+    }
+
+    .workplace-card-overlay p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .value-icon img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .values-grid .value-card {
+        height: 214px;
+        min-width: 75%;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .value-card h3 {
+        font-size: 18px;
+    }
+
+    /* SLider coverflow */
+    .aboutus-stack-swiperslid .swiper-wrapper .swiper-slide {
+        height: auto;
+    }
+
+    .aboutus-stack-swiperslid .swiper-wrapper .swiper-slide.swiper-slide-next {
+        padding: unset;
+        margin-left: unset;
+
+    }
+
+    .aboutus-stack-swiperslid .swiper-slide.swiper-slide-visible.swiper-slide-prev,
+    .aboutus-stack-swiperslid .swiper-slide.swiper-slide-visible.swiper-slide-next {
+        padding: 20px 0;
+    }
+
+    .about-swiper-stack-slide .image-wrap {
+        display: block;
+    }
+
+    .about-swiper-stack-slide .image-wrap>img {
+        width: 100%;
+    }
+
+    .about-swiper-stack-slide {
+        background: none !important;
+        flex-wrap: wrap;
+        background-color: #f4edf1 !important;
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+        border-radius: 10px;
+    }
+
+    .about-swiper-stack-slide .card-content {
+        width: 100%;
+        height: auto;
+        background-size: 100px;
+        padding: 30px 20px;
+    }
+
+    .about-swiper-stack-slide .card-content h4 {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    /* End slder coverflow */
+
+    .key-highlight-sec-inves-bankng .highlight-sec .cardsgpr {
+        gap: 15px;
+    }
+
+    .testimonials-header.tobreakonmobile>.common-sec-title {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .our-recent-transaction .partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .our-recent-transaction .partners-grid .partner-card {
+        min-width: 100%;
+        padding: 10px;
+    }
+
+    .service-slider-sec.our-resource-sec-home {
+        background-size: cover;
+        padding-top: 40px;
+        margin-top: 60px;
+    }
+
+    .service-slider-sec.our-resource-sec-home .aboutus-vis-mison-sec .vision-wrapper .vision-card {
+        padding: 38px 15px;
+    }
+
+    .service-slider-sec.our-resource-sec-home .ibf-grid {
+        background: none;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content a {
+        font-size: 16px;
+    }
+
+    .ibf-head.ibf-head-ver-two .commcon-head>h3 {
+        font-size: 48px;
+        line-height: 52px;
+    }
+
+    .partner-card--botom-part-item {
+        width: 100%;
+        text-align: center;
+
+    }
+
+    .partner-card .card-footer>span {
+        font-size: 10px;
+        display: block;
+        width: 50%;
+    }
+
+    .partner-card h3 {
+        font-size: 16px;
+    }
+
+    .partner-card p {
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        /* number of lines */
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .partner-logo img {
+        width: 100%;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content a>img {
+        width: 24px;
+    }
+
+    .investment-outloo.toreverserwoonmob .io-container {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .investment-outloo.toreverserwoonmob .io-container> :first-child {
+        order: 2;
+    }
+
+    .investment-outloo.toreverserwoonmob .io-container> :last-child {
+        order: 1;
+    }
+
+    .service-slider-sec.our-resource-sec-home .aboutus-vis-mison-sec .vision-wrapper .vision-card .vision-icon img {
+        width: 70%;
+    }
+
+    .how-it-works-sec .how-it-works-inner {
+        margin-top: 48px;
+        gap: 15px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .how-it-works-sec .how-it-works-inner .how-itworks-item {
+        padding: 0;
+    }
+
+    .how-it-works-sec .how-it-works-inner .how-itworks-item .how-it-workimg>img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .how-it-works-sec .how-it-works-inner .how-itworks-item .howworktitle {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .how-it-works-sec .how-it-works-inner .how-itworks-item .howworkdesc {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    .myaboutthreecolinnercardcontainer.whychoose-us-inner {
+        display: flex;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+
+    .investorfinanceinner.finance-sec-inner .finance-content {
+        padding: 0;
+    }
+
+    .finance-section.toreversmobrow .finance-sec-inner {
+        flex-direction: column-reverse;
+    }
+
+    .finance-section.toreversmobrow .finance-sec-inner .finance-content {
+        margin-bottom: 40px;
+    }
+
+    .compliance-data-sec .od-header {
+        margin-bottom: 30px;
+    }
+
+    .compliance-data-sec .od-header select {
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .compliance-data-sec .od-tabs {
+        gap: 10px;
+    }
+
+    .compliance-data-sec .od-tab {
+        padding: 10px 6px;
+        font-size: 15px;
+    }
+
+    .compliance-data-sec .accordion-header .odcard-title {
+        font-size: 18px;
+    }
+
+    .compliance-data-sec .accordion {
+        padding: 15px 14px;
+    }
+
+    .complianceactionbtn {
+        gap: 10px;
+    }
+
+    .complianceactionbtn>a>span {
+        display: none;
+    }
+
+    .compliance-data-sec .accordion .accordion-body .accordion .odcard-title {
+        font-size: 16px;
+    }
+
+    .compliance-data-sec .accordion-body .pdf-list>li>p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .complianceactionbtn>a>img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .accordion-body .static-content p,
+    .accordion-body .static-content ol li {
+        font-size: 14px;
+    }
+
+    .accordion-body .static-content h3 {
+        font-size: 15px;
+        margin: 25px 0 10px 0;
+    }
+
+    .footer-copy p {
+        font-size: 14px;
+    }
+
+}
+
+@media only screen and (max-width:375px) {
+    .impact-container {
+        gap: 10px;
+    }
+
+    .impact-value {
+        font-size: 20px;
+        line-height: 30px;
+        margin-left: 10px;
+    }
+
+    .insights-wrapper .insight-card.investbank-insgihtcard .image-wrap span {
+        font-size: 8px;
+    }
+
+    .workplace-card-overlay .workplace-card-overlay-inner {
+        height: 135px;
+    }
+
+    .aboutus-vis-mison-sec .vision-wrapper .vision-content a {
+        font-size: 14px;
+    }
+
+    .our-recent-transaction .partners-grid .partner-card .partner-card-inner {
+        padding: 8px;
+    }
+
+    .partner-card .card-footer>span {
+        font-size: 8px;
+    }
+
+    .service-slider-sec.our-resource-sec-home .aboutus-vis-mison-sec .vision-wrapper .vision-card {
+        padding: 38px 10px;
+    }
+
+    .compliance-data-sec .od-tab {
+        width: 100%;
+    }
+
+    .compliance-data-sec .accordion-header>span>img {
+        width: 12px;
+    }
+
+    .about-tab-wrapper .about-tab-item {
+        padding: 10px 18px;
+    }
+}

@@ -1,0 +1,650 @@
+/* pantonews section started here  */
+
+.innerbannercontactus.innerbanpantonews {
+    background-image: url('../images/newspaper/pantonewsbanner.webp');
+}
+
+.pantonews-newsfilter,
+.pantonews-firstsec-wrapper {
+    display: flex;
+}
+
+.pantonews-firstsec-wrapper {
+    justify-content: space-between;
+}
+
+.pantonews-newsfilter {
+    gap: 20px;
+}
+
+.pantonews-newsfilter select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding: 8px 16px;
+    background-image: url("../images/newspaper/dropdownicon.svg");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 22px;
+    min-width: 170px;
+    max-height: 40px;
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 15px;
+    color: #4B5963;
+}
+
+.pantonews-newsfilter select option:first-child {
+    display: none;
+}
+
+/* cards css  */
+
+.pantonews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 40px;
+    margin-top: 50px;
+}
+
+/* Card */
+.pantonews-card {
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    max-height: 420px;
+}
+
+.pantonews-card-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: top left;
+    border-radius: 20px;
+}
+
+.pantonews-card-content {
+    padding: 16px;
+    position: relative;
+    top: -60px;
+    padding: 16px;
+    background-color: #F4EDF1;
+    margin: 0px 20px;
+    border-radius: 12px;
+}
+
+.pantonews-card-content:hover {
+    background-color: #8B307C;
+    color: #fff;
+}
+
+.pantonews-card-content:hover .news-date-down .news-date {
+    opacity: 1;
+}
+
+.news-hover-downldimg,
+.press-rel-read-hov {
+    display: none;
+}
+
+.pantonews-card-content:hover .news-hover-downldimg {
+    display: inline-block;
+}
+
+.pantonews-card-content:hover.news-default-downldimg {
+    display: none;
+}
+
+.news-date-down {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+}
+
+.news-date-down .news-date {
+    font-size: 14px;
+    margin-left: 8px;
+    opacity: 0.8;
+}
+
+.pantonews-card-content h3,
+.press-card .press-release-card-title {
+    font-size: 20px;
+    margin: 10px 0;
+    line-height: 26px;
+}
+
+.pantonews-card-content h3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.press-card .press-release-card-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.press-card .publishedby {
+    flex-grow: 1;
+    font-size: 15px;
+}
+
+.pantonews-card-content p {
+    font-size: 16px;
+    font-weight: 300;
+    margin: 0;
+}
+
+.press-release-readmore .news-date {
+    font-size: 14px;
+    padding-left: 16px;
+    font-weight: 300;
+}
+
+
+
+
+
+/* for tabs */
+
+
+.news-tabs {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.press-rel-learnmor {
+    margin-top: auto;
+}
+
+.press-rel-learnmor:hover {
+    color: #8B307C;
+}
+
+.press-card:hover {
+    background-color: #8b307c;
+    color: white;
+}
+
+.press-card:hover .press-rel-learnmor {
+    color: white;
+}
+
+.press-card:hover .press-rel-read-def {
+    display: none;
+}
+
+.press-card:hover .press-rel-read-hov {
+    display: inline-block;
+}
+
+.press-card>.press-date {
+    font-size: 14px;
+}
+
+.news-tabs button {
+    padding: 14px 40px;
+    border-radius: 16px;
+    border: 1px solid #8c2b7a;
+    background: transparent;
+    color: #8c2b7a;
+    cursor: pointer;
+    font-weight: 400;
+    max-width: 600px;
+    width: 600px;
+    max-height: 60px;
+
+}
+
+.news-tabs button.active {
+    background: #8c2b7a;
+    color: #fff;
+}
+
+.press-card {
+    background-color: #F4EDF1;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-downldimg {
+    cursor: pointer;
+}
+
+
+
+
+
+/* media queries  */
+
+@media only screen and (min-width: 768px) and (max-width:992px) {
+    .pantonews-card-content {
+        top: -120px;
+    }
+}
+
+@media only screen and (max-width:768px) {
+    .pantonews-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pantonews-firstsec-wrapper {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .news-tabs {
+        margin-bottom: 40px;
+    }
+
+    .pantonews-card-content {
+        color: white;
+        background-color: #8B307C;
+    }
+
+    .news-hover-downldimg {
+        display: inline-block;
+    }
+}
+
+@media only screen and (max-width:676px) {
+    .pantonews-grid {
+        column-gap: 10px;
+        row-gap: 20px;
+    }
+
+    .pantonews-card-content {
+        top: -120px;
+    }
+
+    .news-tabs button {
+        border-radius: 10px;
+    }
+}
+
+/* Small mobile – 1 item */
+@media only screen and (max-width: 480px) {
+    .pantonews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pantonews-newsfilter select {
+        min-width: 100px;
+    }
+
+    .news-tabs button {
+        padding: 7px 4px;
+    }
+
+    .pantonews-card-content {
+        top: -100px;
+    }
+
+}
+
+
+
+
+/* industry landing page  */
+
+.innerbannercontactus.innerbanindustrylandpage {
+    background-image: url('../images/industries/industrylandpagebanner.webp');
+}
+
+.industry-cards-sec-inner.industrylandingpagethirdsec {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+    row-gap: 40px;
+    margin-top: 50px;
+}
+
+.pagination-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+.page-number,
+.page-arrow {
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+    width: 40px;
+    height: 40px;
+    padding: 4px;
+}
+
+.page-number.active {
+    background: #7a1e6a;
+    color: #fff;
+    border-color: #7a1e6a;
+}
+
+.page-arrow:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.dots {
+    padding: 8px 10px;
+    color: #999;
+}
+
+
+/* media query  */
+
+@media only screen and (max-width:768px) {
+    .industry-cards-sec-inner.industrylandingpagethirdsec {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 10px;
+        row-gap: 16px;
+        margin-top: 40px;
+    }
+
+    .industrylandingpagethirdsec .insight-card.investbank-insgihtcard.myindustrylandpageinsight-card {
+        background-color: #8B307C;
+    }
+
+    .card-content.myindustrylandpagcardcontent .title,
+    .card-content.myindustrylandpagcardcontent .description {
+        color: white;
+        font-size: 16px;
+    }
+
+}
+
+
+
+/* insight page...................  */
+
+.innerbannercontactus.innerbaninsightpage {
+    background-image: url('../images/insight/insightpagebanner.webp');
+}
+
+.insgihtpagecardcontainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+}
+
+.insightpageimage-wrap {
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.insightpageimage-wrap img {
+    transition: transform 0.4s ease, border-radius 0.4s ease;
+}
+
+.insightpageinsight-card:hover img {
+    transform: scale(1.08);
+    border-radius: 20px;
+}
+
+.insightpagecard-content {
+    padding: 20px;
+}
+
+@media only screen and (max-width:768px) {
+    .insgihtpagecardcontainer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+
+
+/* consumer Trade page  */
+
+.innerbannercontactus.innerbanindustryconsumerandtrade {
+    background-image: url('../images/industries/consumertradebanner.webp');
+}
+
+.consumerTradeonlyheadingwithanchortag {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.consumerTradefourcardflexstyle {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media only screen and (max-width:768px) {
+    .consumerTradeonlyfirstsectionstyle {
+        margin-top: 30px;
+    }
+
+    .consumerTradeonlyheadingwithanchortag {
+        flex-direction: column;
+        gap: 20px;
+        padding-right: 18px;
+    }
+}
+
+
+
+
+/* gallary */
+
+.innerbannercontactus.innerbangallary {
+    background-image: url('../images/Gallery/gallarybanner.webp');
+}
+
+
+/* Grid Layout */
+.mygallerypage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Card */
+.mygallerypage-card {
+    position: relative;
+    border-radius: 16px;
+    min-height: 380px;
+    overflow: hidden;
+    box-shadow: 2px 4px 10px 4px rgba(150, 150, 150, 0.5);
+}
+
+
+.mygallerypage-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.mygallerypage-overlay {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 16px;
+
+    /* ✅ PURPLE GRADIENT WITH 50% OPACITY */
+    background: linear-gradient(180deg,
+            rgba(139, 48, 124, 0) 0%,
+            rgba(139, 48, 124, 1) 100%);
+
+    color: #fff;
+}
+
+.mygallerypage-overlay h4 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media only screen and (max-width: 991px) {
+    .mygallerypage-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .mygallerypage-grid {
+        row-gap: 16px;
+        column-gap: 9px;
+    }
+}
+
+@media only screen and (max-width: 479px) {
+    .mygallerypage-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* transactions code capital2  */
+.innerbannercontactus.innerbantransactions {
+    background-image: url('../images/businessv/transactionbanner.webp');
+}
+
+button.transaction-filter-btn {
+    border-radius: 12px;
+    padding: 8px 30px;
+    border: 1px solid;
+    font-weight: 300;
+}
+
+
+.transaction-filter-popup {
+    position: fixed;
+    inset: 0;
+    /* background: rgba(0, 0, 0, 0.4); */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 100px;
+    align-items: center;
+}
+
+.transaction-filter-inner {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 660px;
+    position: relative;
+    border: 1px solid gray;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.transaction-filter-chip.active {
+    background: rgba(139, 48, 124, 1);
+    color: #fff;
+}
+
+.transaction-filter-icon {
+    margin-right: 6px;
+}
+
+.transaction-filter-wrapper a {
+    cursor: pointer;
+}
+
+.transaction-filter-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.transcrossiconwrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.transaction-filter-options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.transaction-filter-chip {
+    min-width: 69px;
+    height: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(75, 89, 99, 1);
+    padding: 2px 20px;
+}
+
+.transaction-apply-btn {
+    border: 1px solid rgba(139, 48, 124, 1);
+    padding: 8px 30px;
+    background-color: rgba(139, 48, 124, 1);
+    color: white;
+    border-radius: 12px;
+}
+
+@media only screen and (max-width: 500px) {
+    .transaction-filter-popup {
+        align-items: start;
+    }
+
+    .transaction-filter-inner {
+        padding: 16px;
+        width: 90vw;
+        overflow: hidden;
+        overflow-y: scroll;
+        max-height: 60vh;
+    }
+
+    .transcrossiconwrapper {
+        margin-bottom: 0px;
+    }
+
+    .transaction-filter-options {
+        margin-bottom: 20px;
+    }
+
+    button.transaction-filter-btn {
+        padding: 8px 20px;
+    }
+}
+
+@media only screen and (max-width: 375px) {
+    .transaction-filter-popup {
+        margin-top: 70px;
+    }
+    .transaction-filter-inner{
+        margin-top: 50px;
+    }
+
+}
+
+
+/* businessownerslandpage  */
+
+.innerbannercontactus.banbusinessowner {
+    background-image: url('../images/businessv/businessownerlandpagecapitalbanner.webp');
+}
+
+ .multileadfounder-sec .businessownerlandpagefirstourstrenghtreachsection{
+     margin-right: 0px;
+     margin-left: -100px;
+}
+.transaction-filter-close{
+    cursor: pointer;
+}

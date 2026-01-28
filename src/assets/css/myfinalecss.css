@@ -1,0 +1,463 @@
+/* about page  */
+
+.newAnchor {
+    color: rgba(139, 48, 124, 1);
+}
+
+/* Right column images */
+
+p.my-diagonal-arr {
+    padding-top: 20px;
+}
+
+p.my-diagonal-arr>a {
+    color: #8e2a7b;
+    display: inline-block;
+}
+
+@media (max-width: 600px) {
+    .expvisioncard {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .about-tab-item {
+        max-width: 100% !important;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .slide-content-wrapper.aboutslidecontwrap {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .myaboutthreecolinnercardcontainer{
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+    .myaboutthreecolinnercardcontainer .newAboutbox{
+        min-width: 40%;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .about-tabs-header.customizinghead::-webkit-scrollbar {
+        display: none;
+    }
+
+    .about-tab-item.myaboutspecialtab {
+        width: 100%;
+        border-radius: 16px;
+    }
+    .about-tab-item {
+        max-width: 60% !important;
+    }
+}
+
+@media (max-width: 476px) {
+    .slide-content-wrapper.aboutslidecontwrap .left-col {
+        padding: 40px 16px;
+    }
+
+    .slide-content-wrapper.aboutslidecontwrap {
+        gap: 40px;
+    }
+
+    .row.myaboutthreecolinnercardcontainer {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .row.myaboutthreecolinnercardcontainer::-webkit-scrollbar {
+        display: none;
+    }
+    .threecol-itm-img>.hovepng {
+        display: inline-block;
+    }
+
+    .about-tab-item {
+        max-width: 100% !important;
+    }
+
+}
+
+/* about page completed  */
+
+/* investbank start  */
+
+.myinnerbanner {
+    position: relative;
+    background-image: url('../images/businessv/businesvertban.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.right-col.newAbout.mygraph.invebankmygrph {
+    padding: 60px 0px;
+}
+
+
+
+.leftbuildimg {
+    height: 100%;
+
+}
+
+
+@media (max-width: 1055px) {
+
+    /* Parent flex ko column bana do */
+    .myinvbankmultiplecardsparentdiv {
+        flex-direction: column !important;
+        padding: 0px 100px;
+    }
+
+    /* LEFT PART */
+    .leftpartV {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .leftimgcont,
+    .leftbuildimg {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+
+@media (max-width: 992px) {
+
+    .slide-content-wrapper.invbankbac.investbankmaincontaa {
+        padding: 0px;
+    }
+
+    .right-col.newAbout.mygraph.invebankmygrph {
+        padding-right: 25px;
+    }
+
+    .myinvbankmultiplecardsparentdiv {
+        padding: 0px 20px;
+    }
+
+    .mainconta {
+        padding: 10px !important;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .slide-content-wrapper.invbankbac.investbankmaincontaa {
+        flex-direction: column;
+    }
+
+    .right-col.newAbout.mygraph.invebankmygrph {
+        padding: 0px 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+
+    .myinvbankmultiplecardsparentdiv {
+        padding: 0px 16px;
+    }
+
+    .highlight-desc {
+        font-size: 11px;
+    }
+
+
+    .slide-content-wrapper.invbankbac.investbankmaincontaa {
+        margin-top: 60px;
+    }
+
+    .slide-content-wrapper.invbankbac.investbankmaincontaa>.left-col.invbankleftcol {
+        padding: 0px 16px;
+    }
+
+    .right-col.newAbout.mygraph.invebankmygrph {
+        padding: 0px 16px;
+        margin-top: 40px;
+    }
+}
+
+/* investbank end  here*/
+
+/* industries trade start here  */
+
+.myinnerbannerct {
+    position: relative;
+    background-image: url('../images/industries/indusbanner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    max-height: 420px;
+}
+
+img.myemptycart {
+    border-radius: 16px !important;
+}
+
+.consutrad {
+    background-color: #F4EDF1;
+    padding: 50px 100px;
+
+}
+
+/* Our Experience Includes: */
+
+.constradourexp {
+    margin: 100px;
+}
+
+.constradourexpcont {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.constradourexpparent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.constradourexpchildonehead {
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+}
+
+.constradourexpcardcont {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+}
+
+
+.constradourexpcards {
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 20px;
+    background-color: #F4EDF1;
+    width: 295px;
+    height: 218px;
+}
+
+.constradourexpcards:hover {
+    background-color: #8B307C;
+    color: white;
+}
+
+.constradourexpcardsimg {
+    height: 76px;
+    width: 76px;
+}
+
+.constradourexpcards:hover .defapng {
+    display: none;
+}
+
+.constradourexpcards .hovepng {
+    display: none;
+}
+
+.constradourexpcards:hover .hovepng {
+    display: inline-block;
+}
+
+.constradourexpcards:hover .defapng {
+    display: none;
+}
+
+.constradourexpcardspara {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 19px;
+}
+
+@media (min-width: 1200px) {
+    .myinnerbannerct {
+        height: 420px;
+    }
+}
+
+@media (max-width: 1055px) {
+    .myconsumerTradmultiplecardparentdiv {
+        flex-direction: column !important;
+        padding: 0px 100px;
+    }
+
+    .leftimgcont {
+        width: 100%;
+        height: auto;
+    }
+
+    .leftimgcont img {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+
+/* doubt  */
+
+@media (max-width: 992px) {
+
+    .mygraph {
+        margin-top: 0px;
+        padding-left: 50px;
+    }
+
+    .left-col-inner.mainconta {
+        padding-bottom: 0px !important;
+        padding-right: 0px !important;
+    }
+
+    .constradourexpcardcont {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .constradourexpcards {
+        width: 100%;
+    }
+
+    .slide-content-wrapper.consutrad.consutradcont {
+        padding: 50px 25px;
+    }
+
+    .slide-content-wrapper.consutrad.consutradcont>.left-col {
+        padding: 0px;
+    }
+
+    .constradourexp {
+        margin: 60px 25px;
+    }
+
+    .myconsumerTradmultiplecardparentdiv {
+        padding: 0px 25px;
+    }
+
+    .consumertradefourcardscollection {
+        margin: 0px;
+        width: 100%;
+    }
+
+    .consumertradevisionwrapper {
+        margin: 60px 25px;
+    }
+}
+
+@media (max-width:768px) {
+    .slide-content-wrapper.consutrad.consutradcont {
+        flex-direction: column;
+    }
+
+    .myconsumdertrademygraph {
+        padding: 0px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .consutrad {
+        padding: 20px;
+    }
+
+    .left-col-inner.mainconta {
+        padding: 0px !important;
+    }
+
+    .mygraph {
+        padding-left: 0px;
+    }
+
+    .constradourexp {
+        margin: 60px 20px;
+    }
+
+    .constradourexpparent {
+        flex-direction: column;
+    }
+
+    .constradourexpcardcont {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .slide-content-wrapper.consutrad.consutradcont {
+        padding: 60px 16px;
+    }
+
+    .constradourexp {
+        margin: 60px 16px;
+    }
+
+    .myconsumerTradmultiplecardparentdiv {
+        padding: 0px 16px;
+    }
+
+    .constradourexpcardcont {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 20px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .constradourexpcardcont {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .constradourexpcardcont::-webkit-scrollbar {
+        display: none;
+    }
+
+    .constradourexpcards {
+        background-color: #8B307C;
+        min-width: 410px;
+        max-width: 410px;
+        flex-shrink: 0;
+        color: white;
+    }
+
+    .constradourexpcards>.defapng {
+        display: none;
+    }
+
+    .constradourexpcards>.hovepng {
+        display: inline-block;
+    }
+
+}
+
+/* industries ends here  */
